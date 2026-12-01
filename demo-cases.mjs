@@ -1,0 +1,2 @@
+import {fixture,evaluate} from './workflow.mjs';
+export function cases(){return ['Healthy exit','Stale reference','Price disagreement','Low liquidity','Normal price'].map((label,i)=>{const f=fixture();if(i===1)f.reference.at=90;if(i===2)f.reference.price=100;if(i===3)f.quote.liquidity=1;if(i===4){f.primary.price=99;f.reference.price=99;f.quote.expectedOut=396;f.quote.minOut=395}return {label,baseline:f.primary.price*10000<=f.position.peak*(10000-f.policy.drawdownBps)?'SELL_PROPOSAL':'HOLD',guarded:evaluate(f),input:f}})}

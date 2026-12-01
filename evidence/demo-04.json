@@ -1,0 +1,273 @@
+[
+  {
+    "label": "Healthy exit",
+    "baseline": "SELL_PROPOSAL",
+    "guarded": {
+      "action": "SELL_PROPOSAL",
+      "size": 4,
+      "drawdownBps": 2000,
+      "mode": "SIMULATION",
+      "from": "RISK",
+      "to": "STABLE",
+      "minOut": 319,
+      "expiresAt": 104,
+      "execution": "NOT_AUTHORIZED"
+    },
+    "input": {
+      "now": 100,
+      "position": {
+        "asset": "RISK",
+        "units": 10,
+        "peak": 100
+      },
+      "primary": {
+        "source": "feed-a",
+        "asset": "RISK",
+        "price": 80,
+        "at": 99
+      },
+      "reference": {
+        "source": "feed-b",
+        "asset": "RISK",
+        "price": 80,
+        "at": 99
+      },
+      "quote": {
+        "from": "RISK",
+        "to": "STABLE",
+        "chain": 133,
+        "router": "fixture-router",
+        "at": 99,
+        "units": 4,
+        "expectedOut": 320,
+        "minOut": 319,
+        "liquidity": 1000
+      },
+      "policy": {
+        "primarySource": "feed-a",
+        "referenceSource": "feed-b",
+        "chain": 133,
+        "router": "fixture-router",
+        "stable": "STABLE",
+        "maxAge": 5,
+        "maxSell": 4,
+        "drawdownBps": 1000,
+        "maxSlippageBps": 100,
+        "minLiquidity": 500,
+        "maxDisagreementBps": 100
+      }
+    }
+  },
+  {
+    "label": "Stale reference",
+    "baseline": "SELL_PROPOSAL",
+    "guarded": {
+      "action": "HOLD",
+      "reason": "stale",
+      "mode": "SIMULATION"
+    },
+    "input": {
+      "now": 100,
+      "position": {
+        "asset": "RISK",
+        "units": 10,
+        "peak": 100
+      },
+      "primary": {
+        "source": "feed-a",
+        "asset": "RISK",
+        "price": 80,
+        "at": 99
+      },
+      "reference": {
+        "source": "feed-b",
+        "asset": "RISK",
+        "price": 80,
+        "at": 90
+      },
+      "quote": {
+        "from": "RISK",
+        "to": "STABLE",
+        "chain": 133,
+        "router": "fixture-router",
+        "at": 99,
+        "units": 4,
+        "expectedOut": 320,
+        "minOut": 319,
+        "liquidity": 1000
+      },
+      "policy": {
+        "primarySource": "feed-a",
+        "referenceSource": "feed-b",
+        "chain": 133,
+        "router": "fixture-router",
+        "stable": "STABLE",
+        "maxAge": 5,
+        "maxSell": 4,
+        "drawdownBps": 1000,
+        "maxSlippageBps": 100,
+        "minLiquidity": 500,
+        "maxDisagreementBps": 100
+      }
+    }
+  },
+  {
+    "label": "Price disagreement",
+    "baseline": "SELL_PROPOSAL",
+    "guarded": {
+      "action": "HOLD",
+      "reason": "source-disagreement",
+      "mode": "SIMULATION"
+    },
+    "input": {
+      "now": 100,
+      "position": {
+        "asset": "RISK",
+        "units": 10,
+        "peak": 100
+      },
+      "primary": {
+        "source": "feed-a",
+        "asset": "RISK",
+        "price": 80,
+        "at": 99
+      },
+      "reference": {
+        "source": "feed-b",
+        "asset": "RISK",
+        "price": 100,
+        "at": 99
+      },
+      "quote": {
+        "from": "RISK",
+        "to": "STABLE",
+        "chain": 133,
+        "router": "fixture-router",
+        "at": 99,
+        "units": 4,
+        "expectedOut": 320,
+        "minOut": 319,
+        "liquidity": 1000
+      },
+      "policy": {
+        "primarySource": "feed-a",
+        "referenceSource": "feed-b",
+        "chain": 133,
+        "router": "fixture-router",
+        "stable": "STABLE",
+        "maxAge": 5,
+        "maxSell": 4,
+        "drawdownBps": 1000,
+        "maxSlippageBps": 100,
+        "minLiquidity": 500,
+        "maxDisagreementBps": 100
+      }
+    }
+  },
+  {
+    "label": "Low liquidity",
+    "baseline": "SELL_PROPOSAL",
+    "guarded": {
+      "action": "HOLD",
+      "reason": "execution-risk",
+      "mode": "SIMULATION"
+    },
+    "input": {
+      "now": 100,
+      "position": {
+        "asset": "RISK",
+        "units": 10,
+        "peak": 100
+      },
+      "primary": {
+        "source": "feed-a",
+        "asset": "RISK",
+        "price": 80,
+        "at": 99
+      },
+      "reference": {
+        "source": "feed-b",
+        "asset": "RISK",
+        "price": 80,
+        "at": 99
+      },
+      "quote": {
+        "from": "RISK",
+        "to": "STABLE",
+        "chain": 133,
+        "router": "fixture-router",
+        "at": 99,
+        "units": 4,
+        "expectedOut": 320,
+        "minOut": 319,
+        "liquidity": 1
+      },
+      "policy": {
+        "primarySource": "feed-a",
+        "referenceSource": "feed-b",
+        "chain": 133,
+        "router": "fixture-router",
+        "stable": "STABLE",
+        "maxAge": 5,
+        "maxSell": 4,
+        "drawdownBps": 1000,
+        "maxSlippageBps": 100,
+        "minLiquidity": 500,
+        "maxDisagreementBps": 100
+      }
+    }
+  },
+  {
+    "label": "Normal price",
+    "baseline": "HOLD",
+    "guarded": {
+      "action": "HOLD",
+      "reason": "threshold",
+      "mode": "SIMULATION"
+    },
+    "input": {
+      "now": 100,
+      "position": {
+        "asset": "RISK",
+        "units": 10,
+        "peak": 100
+      },
+      "primary": {
+        "source": "feed-a",
+        "asset": "RISK",
+        "price": 99,
+        "at": 99
+      },
+      "reference": {
+        "source": "feed-b",
+        "asset": "RISK",
+        "price": 99,
+        "at": 99
+      },
+      "quote": {
+        "from": "RISK",
+        "to": "STABLE",
+        "chain": 133,
+        "router": "fixture-router",
+        "at": 99,
+        "units": 4,
+        "expectedOut": 396,
+        "minOut": 395,
+        "liquidity": 1000
+      },
+      "policy": {
+        "primarySource": "feed-a",
+        "referenceSource": "feed-b",
+        "chain": 133,
+        "router": "fixture-router",
+        "stable": "STABLE",
+        "maxAge": 5,
+        "maxSell": 4,
+        "drawdownBps": 1000,
+        "maxSlippageBps": 100,
+        "minLiquidity": 500,
+        "maxDisagreementBps": 100
+      }
+    }
+  }
+]

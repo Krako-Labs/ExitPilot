@@ -1,0 +1,257 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ExitPilot</title><style>body{margin:0;background:#101723;color:#eef2f8;font:16px system-ui}main{max-width:900px;margin:auto;padding:32px 20px}h1{font-size:38px;margin:8px 0}small{color:#9cb0cb}section{background:#1b2636;border:1px solid #40516a;border-radius:12px;padding:20px;margin-top:16px}summary{cursor:pointer;font-weight:650}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;color:#c7d5e8}strong{color:#a7ebd0}p{line-height:1.5}.note{border-left:3px solid #f4c56a;padding-left:12px;color:#f4dca7}</style><main><small>HSK SEOUL 2026 • LOCAL PROTOTYPE</small><h1>ExitPilot</h1><h2>Exit decision | Risk exposure</h2><p>Compare a fixed stop with a bounded exit on the same hypothetical holding.</p><p class="note">Captured results from actual local code execution. Hypothetical positions / mock payments only. No wallet, HSP or transaction. Expand a scenario to inspect input and result.</p><section><details open><summary>Healthy exit</summary><p>Baseline: SELL_PROPOSAL</p><p><strong>Guarded result: SELL_PROPOSAL</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;SELL_PROPOSAL&quot;,
+    &quot;size&quot;: 4,
+    &quot;drawdownBps&quot;: 2000,
+    &quot;mode&quot;: &quot;SIMULATION&quot;,
+    &quot;from&quot;: &quot;RISK&quot;,
+    &quot;to&quot;: &quot;STABLE&quot;,
+    &quot;minOut&quot;: 319,
+    &quot;expiresAt&quot;: 104,
+    &quot;execution&quot;: &quot;NOT_AUTHORIZED&quot;
+  },
+  &quot;input&quot;: {
+    &quot;now&quot;: 100,
+    &quot;position&quot;: {
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;units&quot;: 10,
+      &quot;peak&quot;: 100
+    },
+    &quot;primary&quot;: {
+      &quot;source&quot;: &quot;feed-a&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 80,
+      &quot;at&quot;: 99
+    },
+    &quot;reference&quot;: {
+      &quot;source&quot;: &quot;feed-b&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 80,
+      &quot;at&quot;: 99
+    },
+    &quot;quote&quot;: {
+      &quot;from&quot;: &quot;RISK&quot;,
+      &quot;to&quot;: &quot;STABLE&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;at&quot;: 99,
+      &quot;units&quot;: 4,
+      &quot;expectedOut&quot;: 320,
+      &quot;minOut&quot;: 319,
+      &quot;liquidity&quot;: 1000
+    },
+    &quot;policy&quot;: {
+      &quot;primarySource&quot;: &quot;feed-a&quot;,
+      &quot;referenceSource&quot;: &quot;feed-b&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;stable&quot;: &quot;STABLE&quot;,
+      &quot;maxAge&quot;: 5,
+      &quot;maxSell&quot;: 4,
+      &quot;drawdownBps&quot;: 1000,
+      &quot;maxSlippageBps&quot;: 100,
+      &quot;minLiquidity&quot;: 500,
+      &quot;maxDisagreementBps&quot;: 100
+    }
+  }
+}</pre></details></section><section><details ><summary>Stale reference</summary><p>Baseline: SELL_PROPOSAL</p><p><strong>Guarded result: HOLD</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;HOLD&quot;,
+    &quot;reason&quot;: &quot;stale&quot;,
+    &quot;mode&quot;: &quot;SIMULATION&quot;
+  },
+  &quot;input&quot;: {
+    &quot;now&quot;: 100,
+    &quot;position&quot;: {
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;units&quot;: 10,
+      &quot;peak&quot;: 100
+    },
+    &quot;primary&quot;: {
+      &quot;source&quot;: &quot;feed-a&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 80,
+      &quot;at&quot;: 99
+    },
+    &quot;reference&quot;: {
+      &quot;source&quot;: &quot;feed-b&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 80,
+      &quot;at&quot;: 90
+    },
+    &quot;quote&quot;: {
+      &quot;from&quot;: &quot;RISK&quot;,
+      &quot;to&quot;: &quot;STABLE&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;at&quot;: 99,
+      &quot;units&quot;: 4,
+      &quot;expectedOut&quot;: 320,
+      &quot;minOut&quot;: 319,
+      &quot;liquidity&quot;: 1000
+    },
+    &quot;policy&quot;: {
+      &quot;primarySource&quot;: &quot;feed-a&quot;,
+      &quot;referenceSource&quot;: &quot;feed-b&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;stable&quot;: &quot;STABLE&quot;,
+      &quot;maxAge&quot;: 5,
+      &quot;maxSell&quot;: 4,
+      &quot;drawdownBps&quot;: 1000,
+      &quot;maxSlippageBps&quot;: 100,
+      &quot;minLiquidity&quot;: 500,
+      &quot;maxDisagreementBps&quot;: 100
+    }
+  }
+}</pre></details></section><section><details ><summary>Price disagreement</summary><p>Baseline: SELL_PROPOSAL</p><p><strong>Guarded result: HOLD</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;HOLD&quot;,
+    &quot;reason&quot;: &quot;source-disagreement&quot;,
+    &quot;mode&quot;: &quot;SIMULATION&quot;
+  },
+  &quot;input&quot;: {
+    &quot;now&quot;: 100,
+    &quot;position&quot;: {
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;units&quot;: 10,
+      &quot;peak&quot;: 100
+    },
+    &quot;primary&quot;: {
+      &quot;source&quot;: &quot;feed-a&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 80,
+      &quot;at&quot;: 99
+    },
+    &quot;reference&quot;: {
+      &quot;source&quot;: &quot;feed-b&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 100,
+      &quot;at&quot;: 99
+    },
+    &quot;quote&quot;: {
+      &quot;from&quot;: &quot;RISK&quot;,
+      &quot;to&quot;: &quot;STABLE&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;at&quot;: 99,
+      &quot;units&quot;: 4,
+      &quot;expectedOut&quot;: 320,
+      &quot;minOut&quot;: 319,
+      &quot;liquidity&quot;: 1000
+    },
+    &quot;policy&quot;: {
+      &quot;primarySource&quot;: &quot;feed-a&quot;,
+      &quot;referenceSource&quot;: &quot;feed-b&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;stable&quot;: &quot;STABLE&quot;,
+      &quot;maxAge&quot;: 5,
+      &quot;maxSell&quot;: 4,
+      &quot;drawdownBps&quot;: 1000,
+      &quot;maxSlippageBps&quot;: 100,
+      &quot;minLiquidity&quot;: 500,
+      &quot;maxDisagreementBps&quot;: 100
+    }
+  }
+}</pre></details></section><section><details ><summary>Low liquidity</summary><p>Baseline: SELL_PROPOSAL</p><p><strong>Guarded result: HOLD</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;HOLD&quot;,
+    &quot;reason&quot;: &quot;execution-risk&quot;,
+    &quot;mode&quot;: &quot;SIMULATION&quot;
+  },
+  &quot;input&quot;: {
+    &quot;now&quot;: 100,
+    &quot;position&quot;: {
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;units&quot;: 10,
+      &quot;peak&quot;: 100
+    },
+    &quot;primary&quot;: {
+      &quot;source&quot;: &quot;feed-a&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 80,
+      &quot;at&quot;: 99
+    },
+    &quot;reference&quot;: {
+      &quot;source&quot;: &quot;feed-b&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 80,
+      &quot;at&quot;: 99
+    },
+    &quot;quote&quot;: {
+      &quot;from&quot;: &quot;RISK&quot;,
+      &quot;to&quot;: &quot;STABLE&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;at&quot;: 99,
+      &quot;units&quot;: 4,
+      &quot;expectedOut&quot;: 320,
+      &quot;minOut&quot;: 319,
+      &quot;liquidity&quot;: 1
+    },
+    &quot;policy&quot;: {
+      &quot;primarySource&quot;: &quot;feed-a&quot;,
+      &quot;referenceSource&quot;: &quot;feed-b&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;stable&quot;: &quot;STABLE&quot;,
+      &quot;maxAge&quot;: 5,
+      &quot;maxSell&quot;: 4,
+      &quot;drawdownBps&quot;: 1000,
+      &quot;maxSlippageBps&quot;: 100,
+      &quot;minLiquidity&quot;: 500,
+      &quot;maxDisagreementBps&quot;: 100
+    }
+  }
+}</pre></details></section><section><details ><summary>Normal price</summary><p>Baseline: HOLD</p><p><strong>Guarded result: HOLD</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;HOLD&quot;,
+    &quot;reason&quot;: &quot;threshold&quot;,
+    &quot;mode&quot;: &quot;SIMULATION&quot;
+  },
+  &quot;input&quot;: {
+    &quot;now&quot;: 100,
+    &quot;position&quot;: {
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;units&quot;: 10,
+      &quot;peak&quot;: 100
+    },
+    &quot;primary&quot;: {
+      &quot;source&quot;: &quot;feed-a&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 99,
+      &quot;at&quot;: 99
+    },
+    &quot;reference&quot;: {
+      &quot;source&quot;: &quot;feed-b&quot;,
+      &quot;asset&quot;: &quot;RISK&quot;,
+      &quot;price&quot;: 99,
+      &quot;at&quot;: 99
+    },
+    &quot;quote&quot;: {
+      &quot;from&quot;: &quot;RISK&quot;,
+      &quot;to&quot;: &quot;STABLE&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;at&quot;: 99,
+      &quot;units&quot;: 4,
+      &quot;expectedOut&quot;: 396,
+      &quot;minOut&quot;: 395,
+      &quot;liquidity&quot;: 1000
+    },
+    &quot;policy&quot;: {
+      &quot;primarySource&quot;: &quot;feed-a&quot;,
+      &quot;referenceSource&quot;: &quot;feed-b&quot;,
+      &quot;chain&quot;: 133,
+      &quot;router&quot;: &quot;fixture-router&quot;,
+      &quot;stable&quot;: &quot;STABLE&quot;,
+      &quot;maxAge&quot;: 5,
+      &quot;maxSell&quot;: 4,
+      &quot;drawdownBps&quot;: 1000,
+      &quot;maxSlippageBps&quot;: 100,
+      &quot;minLiquidity&quot;: 500,
+      &quot;maxDisagreementBps&quot;: 100
+    }
+  }
+}</pre></details></section></main></html>
