@@ -1,0 +1,117 @@
+{
+  "browser": "Chrome CDP",
+  "desktopAndMobileLayout": true,
+  "status": "Completed read/local workflow · 9d29545f-5093-4684-991c-a4584cc9c149",
+  "summary": "USDC: HOLD_SIZE_IMPACT (8321 bps) | USDT: WITHIN_BOUND (1 bps) · Gas proxy 74 bps | HOLD | AGREES_WITH_HOLD | HSK_ORACLE_STALE_OR_UNKNOWN | USDT_INDEPENDENT_VALUATION_UNVERIFIED | GAS_AND_POSITION_UNVERIFIED | No trade executed.",
+  "proof": {
+    "runId": "9d29545f-5093-4684-991c-a4584cc9c149",
+    "at": "2026-12-02T08:08:43.021Z",
+    "mode": "CURRENT_READ_OR_LOCAL_WORKFLOW_NO_REAL_PAYMENT_OR_TRADE",
+    "result": {
+      "mode": "PUBLIC READ ONLY + AI RISK REVIEW",
+      "block": "0x1d7e440",
+      "hash": "0xc3950b6dc665a54753db83269851ed98b10e9df74e450b271fcc94dd344625d3",
+      "at": "2026-12-02T08:08:43.015Z",
+      "oracle": {
+        "h": {
+          "answer": "8053400",
+          "updated": 1796182285,
+          "round": "18446744073709573234",
+          "raw": "0x000000000000000000000000000000000000000000000001000000000000547200000000000000000000000000000000000000000000000000000000007ae298000000000000000000000000000000000000000000000000000000006b0f910d000000000000000000000000000000000000000000000000000000006b0f910d0000000000000000000000000000000000000000000000010000000000005472",
+          "decimals": 8,
+          "feed": "0x86CE42c1b714149Dc3A7b17169EF67b5F78A224b"
+        },
+        "u": {
+          "answer": "99978519",
+          "updated": 1796198423,
+          "round": "18446744073709552335",
+          "raw": "0x00000000000000000000000000000000000000000000000100000000000002cf0000000000000000000000000000000000000000000000000000000005f58d17000000000000000000000000000000000000000000000000000000006b0fd017000000000000000000000000000000000000000000000000000000006b0fd01700000000000000000000000000000000000000000000000100000000000002cf",
+          "decimals": 8,
+          "feed": "0x244Ce344df8837c9d938867E2Ffbf0E4B0169B56"
+        }
+      },
+      "gasPriceWei": "0x746a61ca40",
+      "pairs": [
+        {
+          "symbol": "USDC",
+          "pool": "0xb580d654ce892181937aac80ea165950cb7d0e02",
+          "fee": 3000,
+          "oneRaw": "42274",
+          "tenRaw": "70990",
+          "impactBps": 8321,
+          "sizeCheck": "HOLD_SIZE_IMPACT",
+          "execution": "NOT_AUTHORIZED",
+          "gasScenario": {
+            "units": "112923",
+            "priceWei": "500001000000",
+            "budgetWei": "112923225846000000",
+            "mode": "2X_QUOTER_SCENARIO_NOT_TRANSACTION_ESTIMATE",
+            "execution": "NOT_AUTHORIZED"
+          },
+          "gasProxy": {
+            "mode": "GAS_PROXY_UNAVAILABLE",
+            "action": "HOLD",
+            "execution": "NOT_AUTHORIZED"
+          }
+        },
+        {
+          "symbol": "USDT",
+          "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+          "fee": 3000,
+          "oneRaw": "80168",
+          "tenRaw": "801679",
+          "impactBps": 1,
+          "sizeCheck": "WITHIN_BOUND",
+          "execution": "NOT_AUTHORIZED",
+          "gasScenario": {
+            "units": "73920",
+            "priceWei": "500001000000",
+            "budgetWei": "73920147840000000",
+            "mode": "2X_QUOTER_SCENARIO_NOT_TRANSACTION_ESTIMATE",
+            "execution": "NOT_AUTHORIZED"
+          },
+          "gasProxy": {
+            "mode": "SAME_ROUTE_GAS_PROXY",
+            "gasUSDTMinor": "5927",
+            "gasBps": "74",
+            "screen": "WITHIN_PROXY_BOUND",
+            "action": "HOLD",
+            "execution": "NOT_AUTHORIZED"
+          }
+        }
+      ],
+      "model": "gemma3:4b",
+      "raw": "HOLD",
+      "decision": {
+        "action": "HOLD",
+        "reasons": [
+          "HSK_ORACLE_STALE_OR_UNKNOWN",
+          "USDT_INDEPENDENT_VALUATION_UNVERIFIED",
+          "GAS_AND_POSITION_UNVERIFIED"
+        ],
+        "candidates": [
+          {
+            "symbol": "USDT",
+            "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+            "fee": 3000,
+            "oneRaw": "80168",
+            "tenRaw": "801679",
+            "impactBps": 1,
+            "sizeCheck": "WITHIN_BOUND",
+            "execution": "NOT_AUTHORIZED",
+            "gasScenario": {
+              "units": "73920",
+              "priceWei": "500001000000",
+              "budgetWei": "73920147840000000",
+              "mode": "2X_QUOTER_SCENARIO_NOT_TRANSACTION_ESTIMATE",
+              "execution": "NOT_AUTHORIZED"
+            }
+          }
+        ],
+        "execution": "NOT_AUTHORIZED",
+        "ai": "AGREES_WITH_HOLD"
+      },
+      "limit": "No verified USDT oracle, gas or position; no executable proposal or trade."
+    }
+  }
+}
