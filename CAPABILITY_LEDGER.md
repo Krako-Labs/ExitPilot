@@ -55,3 +55,7 @@ Reject malformed/noncanonical RPC block timestamps before using freshness eviden
 ## 2026-12-03 01:00 current preview
 
 Scenario response binding and stale result clearing; current evidence in CURRENT_STATUS.md. Public HSKSwap mainnet quote reads and local AI review were previously recorded; HashKey Testnet RPC was verified. No swap or actual position.
+
+## 02:00 portable preview
+
+Allowlisted source copied to clean temporary directory; fixture-only preview and negative permission checks executed under Node 26. No credentials, wallet, HSP endpoint, public deployment or final video. See evidence/portable-preview-0200.json.
