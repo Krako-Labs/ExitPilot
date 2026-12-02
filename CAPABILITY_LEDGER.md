@@ -44,3 +44,5 @@ POST /current-evidence uses fixed Node child command route-size-guard.mjs, singl
 ## 15:08 current workflow update
 
 Browser now invokes actual market-agent, showing AI agreement/rejection and mandatory HOLD reasons. No execution or wallet.
+
+- Public native gas price plus 2x Quoter scenario; still no executable trade.

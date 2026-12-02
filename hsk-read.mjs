@@ -1,6 +1,6 @@
 import {execFileSync} from 'node:child_process';
 const RPC='https://mainnet.hsk.xyz';
-const methods=new Set(['eth_chainId','eth_blockNumber','eth_getBlockByNumber','eth_call']);
+const methods=new Set(['eth_chainId','eth_blockNumber','eth_getBlockByNumber','eth_call','eth_gasPrice']);
 export function rpc(method,params=[],endpoint=RPC){
  if(!methods.has(method)||![RPC,'https://hashkey.drpc.org'].includes(endpoint))throw Error('read-only allowlist');
  const o=JSON.parse(execFileSync('/usr/bin/curl',['-fsS','--max-time','10','-H','Content-Type: application/json','--data',JSON.stringify({jsonrpc:'2.0',id:1,method,params}),endpoint],{encoding:'utf8',maxBuffer:1000000}));

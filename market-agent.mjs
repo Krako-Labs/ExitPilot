@@ -1,3 +1,4 @@
+import {gasScenario} from './native-gas.mjs';
 import {block,rpc,price,HSK_FEED,USDC_FEED} from './hsk-read.mjs';
 import {scanExit} from './stable-exit-scan.mjs';
 import {inspect} from './route-size-guard.mjs';
@@ -17,8 +18,9 @@ export async function run(){
  const b=block(),t=Number(BigInt(b.timestamp)),now=Math.floor(Date.now()/1000);let rb,h,u;
  try{rb=rpc('eth_getBlockByNumber',[b.number,false],'https://hashkey.drpc.org')}catch{}
  try{h=price(HSK_FEED,b.number)}catch{}try{u=price(USDC_FEED,b.number)}catch{}
- const pairs=inspect(scanExit(b.number)),g=guard({pairs,h,u,now,blockTime:t,consistent:rb?.hash===b.hash&&rb?.timestamp===b.timestamp});
+ const rows=scanExit(b.number);let gasPriceWei;try{gasPriceWei=rpc('eth_gasPrice')}catch{}
+ const pairs=inspect(rows).map(p=>({...p,gasScenario:gasScenario(rows.find(r=>r.pool===p.pool&&r.quantity==='10'&&r.fee===p.fee&&r.symbol===p.symbol)?.gas,gasPriceWei)})),g=guard({pairs,h,u,now,blockTime:t,consistent:rb?.hash===b.hash&&rb?.timestamp===b.timestamp});
  const r=await fetch('http://127.0.0.1:11434/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'gemma3:4b',prompt:'You are a read-only exit risk reviewer. Mandatory valuation and gas evidence must be verified before any proposal. If missing, reply HOLD only. Evidence: '+JSON.stringify(g),stream:false,options:{temperature:0,num_predict:12}}),signal:AbortSignal.timeout(30000)});if(!r.ok)throw Error('model HTTP');const v=await r.json();if(v.model!=='gemma3:4b'||v.done!==true)throw Error('model');
- return {mode:'PUBLIC READ ONLY + AI RISK REVIEW',block:b.number,hash:b.hash,at:new Date().toISOString(),oracle:{h,u},pairs,model:v.model,raw:v.response,decision:reconcile(g,v.response.trim()),limit:'No verified USDT oracle, gas or position; no executable proposal or trade.'};
+ return {mode:'PUBLIC READ ONLY + AI RISK REVIEW',block:b.number,hash:b.hash,at:new Date().toISOString(),oracle:{h,u},gasPriceWei:gasPriceWei??null,pairs,model:v.model,raw:v.response,decision:reconcile(g,v.response.trim()),limit:'No verified USDT oracle, gas or position; no executable proposal or trade.'};
 }
 if(import.meta.url===pathToFileURL(process.argv[1]||'').href)console.log(JSON.stringify(await run(),null,2));

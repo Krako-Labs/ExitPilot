@@ -61,3 +61,7 @@ Run: `node market-agent.mjs`. See `evidence/agent-15.json` and stderr.
 ### Current workflow update (December 2)
 
 Browser now invokes actual market-agent, showing AI agreement/rejection and mandatory HOLD reasons. No execution or wallet.
+
+## Native gas evidence (2026-12-02)
+
+Current workflow reads public HSK gas price and shows a 2x Quoter gas-unit scenario in native HSK wei. This is not a wallet-specific transaction estimate, USD conversion or permission to trade. Final action remains HOLD.
