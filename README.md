@@ -86,3 +86,8 @@ Reject malformed/noncanonical RPC block timestamps before using freshness eviden
 See [submission draft and video outline](SUBMISSION_DRAFT.md). Initial submission testnet and later mainnet requirements are separate. No actual transaction or payment is claimed.
 
 Run `node testnet-preflight.mjs` for public HashKey testnet chain/block/gas verification; not a DEX route or execution.
+
+
+## 22:00 KST checkpoint
+
+Use the **Check testnet** button in the local demo to run a fresh Chain 133 public RPC preflight. It does not execute a swap or verify a DEX route. The separate existing market workflow uses mainnet read-only quotes.
