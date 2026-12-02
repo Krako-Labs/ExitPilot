@@ -31,3 +31,7 @@ Run `node snapshot-report.mjs` for the bounded evidence workflow. No wallet or H
 ### Read-only size diagnostic (Dec 2)
 
 Run `node route-diagnostic.mjs`. Compares quotes at fixed sizes and checks public aggregate timestamp; no wallet or execution, no oracle substitution.
+
+### 12/2 11:00 KST — read-only supported-token route discovery
+
+Run `node stable-exit-scan.mjs`. Evidence: `evidence/run-11.json`. Official token addresses: https://docs.hskchain.net/docs/Build-on-HashKey-Chain/Token-Contracts ; factory and quoter address facts from @hskswap/sdk-core 1.0.3 (MIT metadata, no imported package source). No trade execution, wallet or HSP.

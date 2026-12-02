@@ -26,3 +26,5 @@
 Added snapshot-report.mjs, regression test, actual execution evidence. No actual trade/payment or AI inference.
 
 - 10:00: public aggregate timestamp / read-only size diagnostic; does not authorize any proposal or trade.
+
+- 11:00: stable-exit-scan.mjs actual public RPC route discovery; no wallet or spend, no live trade. See evidence/run-11.json and tests-11.log.

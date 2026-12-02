@@ -1,0 +1,83 @@
+{
+  "mode": "PUBLIC_READ_ONLY",
+  "block": "0x1d7ba1d",
+  "hash": "0x5a8a7ea3355896e59c5f501be239b737ef8dcf546592e9fb2b3563c110b8af8a",
+  "results": [
+    {
+      "symbol": "USDC",
+      "fee": 100,
+      "status": "NO_POOL"
+    },
+    {
+      "symbol": "USDC",
+      "fee": 500,
+      "status": "NO_POOL"
+    },
+    {
+      "symbol": "USDC",
+      "fee": 3000,
+      "pool": "0xb580d654ce892181937aac80ea165950cb7d0e02",
+      "quantity": "1",
+      "outRaw": "42274",
+      "gas": "98319",
+      "status": "QUOTE_READ"
+    },
+    {
+      "symbol": "USDC",
+      "fee": 3000,
+      "pool": "0xb580d654ce892181937aac80ea165950cb7d0e02",
+      "quantity": "10",
+      "outRaw": "70990",
+      "gas": "112923",
+      "status": "QUOTE_READ"
+    },
+    {
+      "symbol": "USDC",
+      "fee": 10000,
+      "pool": "0x9861246b8bdf619cc0e8c0422e0a662b51a2c3f4",
+      "quantity": "1",
+      "status": "QUOTE_UNAVAILABLE"
+    },
+    {
+      "symbol": "USDC",
+      "fee": 10000,
+      "pool": "0x9861246b8bdf619cc0e8c0422e0a662b51a2c3f4",
+      "quantity": "10",
+      "status": "QUOTE_UNAVAILABLE"
+    },
+    {
+      "symbol": "USDT",
+      "fee": 100,
+      "status": "NO_POOL"
+    },
+    {
+      "symbol": "USDT",
+      "fee": 500,
+      "status": "NO_POOL"
+    },
+    {
+      "symbol": "USDT",
+      "fee": 3000,
+      "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+      "quantity": "1",
+      "outRaw": "80162",
+      "gas": "73930",
+      "status": "QUOTE_READ"
+    },
+    {
+      "symbol": "USDT",
+      "fee": 3000,
+      "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+      "quantity": "10",
+      "outRaw": "801620",
+      "gas": "73930",
+      "status": "QUOTE_READ"
+    },
+    {
+      "symbol": "USDT",
+      "fee": 10000,
+      "status": "NO_POOL"
+    }
+  ],
+  "limit": "Independent same-block quotes; not executable liquidity or a trade recommendation. No wallet, transaction, HSP or gas spend."
+}
