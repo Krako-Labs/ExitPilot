@@ -69,3 +69,8 @@ Current workflow reads public HSK gas price and shows a 2x Quoter gas-unit scena
 ## 17:00 checkpoint — approval-gated preparation
 
 Current live workflow includes a same-route gas-to-USDT proxy. This is not independent valuation or execution permission.
+
+
+## Current verification checkpoint
+
+The current market workflow also checks the quoted block hash and timestamp across two public RPC endpoints after the AI run. A mismatch, stale block or unavailable endpoint remains HOLD. No trade is authorized.
