@@ -57,3 +57,7 @@ Run `node interactive.mjs`, open the printed loopback URL, and select **Compare 
 Actual same-block route data and oracle freshness feed local AI risk review. USDT independent valuation, gas and position remain unverified; hard HOLD even on model disagreement.
 
 Run: `node market-agent.mjs`. See `evidence/agent-15.json` and stderr.
+
+### Current workflow update (December 2)
+
+Browser now invokes actual market-agent, showing AI agreement/rejection and mandatory HOLD reasons. No execution or wallet.

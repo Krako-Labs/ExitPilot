@@ -40,3 +40,7 @@ Run: `node route-size-guard.mjs`. See evidence/run-13.json and .exit; no wallet,
 ## 14:00 current evidence UI
 
 POST /current-evidence uses fixed Node child command route-size-guard.mjs, single in-flight request, loopback origin checks, bounded output and time. No real transaction. QA evidence recorded separately.
+
+## 15:08 current workflow update
+
+Browser now invokes actual market-agent, showing AI agreement/rejection and mandatory HOLD reasons. No execution or wallet.
