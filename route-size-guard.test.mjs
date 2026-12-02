@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {inspect} from './route-size-guard.mjs';
+test('size guard compares only matching pool and currency',()=>{const s={symbol:'USDT',pool:'a',fee:3000,status:'QUOTE_READ',quantity:'1',outRaw:'100'};const l={...s,quantity:'10',outRaw:'990'};assert.equal(inspect([s,l])[0].sizeCheck,'WITHIN_BOUND');assert.equal(inspect([s,{...l,outRaw:'800'}])[0].sizeCheck,'HOLD_SIZE_IMPACT');assert.deepEqual(inspect([s,{...l,symbol:'USDC'}]),[]);assert.throws(()=>inspect([s,l],-1));});
