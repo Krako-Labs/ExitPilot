@@ -51,3 +51,9 @@ Run `node route-size-guard.mjs` and inspect `evidence/run-13.json` and its exit 
 ## Current evidence in the browser (December 2, 14:00)
 
 Run `node interactive.mjs`, open the printed loopback URL, and select **Compare live exit routes**. Read current same-block 1 and 10 WHSK quotes. Size bound only; never submits a trade. The server starts the current workflow on every accepted request, rather than loading an old JSON file. The raw result is shown separately from fixture scenarios. A failed request displays unavailable, not fabricated evidence. Reproduce via `node qa-current.mjs`; no wallet or HSP access.
+
+## 15:00 read-only agent checkpoint
+
+Actual same-block route data and oracle freshness feed local AI risk review. USDT independent valuation, gas and position remain unverified; hard HOLD even on model disagreement.
+
+Run: `node market-agent.mjs`. See `evidence/agent-15.json` and stderr.
