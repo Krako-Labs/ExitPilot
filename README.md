@@ -65,3 +65,7 @@ Browser now invokes actual market-agent, showing AI agreement/rejection and mand
 ## Native gas evidence (2026-12-02)
 
 Current workflow reads public HSK gas price and shows a 2x Quoter gas-unit scenario in native HSK wei. This is not a wallet-specific transaction estimate, USD conversion or permission to trade. Final action remains HOLD.
+
+## 17:00 checkpoint — approval-gated preparation
+
+Current live workflow includes a same-route gas-to-USDT proxy. This is not independent valuation or execution permission.
