@@ -1,0 +1,31 @@
+{
+  "kind": "live browser recording; sampled frames, scripted interactions, no wallet or payment",
+  "checks": [
+    {
+      "scenario": 0,
+      "action": "SELL_PROPOSAL",
+      "label": "Healthy exit",
+      "runId": "a244b4fd-2043-4fe9-97e7-1fbde4fda22d",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "scenario": 1,
+      "action": "HOLD",
+      "label": "Stale reference",
+      "runId": "fa0cdecc-be0e-4a72-aa75-fde70c105622",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "scenario": 3,
+      "action": "HOLD",
+      "label": "Low liquidity",
+      "runId": "ac7c720d-a6e4-47f7-8444-3f46a27cbf41",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    }
+  ],
+  "frames": 73,
+  "elapsedMs": 19023
+}

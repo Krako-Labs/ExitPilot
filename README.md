@@ -91,3 +91,9 @@ Run `node testnet-preflight.mjs` for public HashKey testnet chain/block/gas veri
 ## 22:00 KST checkpoint
 
 Use the **Check testnet** button in the local demo to run a fresh Chain 133 public RPC preflight. It does not execute a swap or verify a DEX route. The separate existing market workflow uses mainnet read-only quotes.
+
+<br />
+
+## Judge walkthrough (December 2, 23:00 KST)
+
+Run \`node interactive.mjs\` and select the scenarios shown in the recorded walkthrough. The app runs actual local code for each click. The comparison uses controlled inputs; it is not evidence of an on-chain swap or HSP payment. The silent browser recording is \`evidence/judge-2300.mp4\` and the checked scenario outcomes are \`evidence/judge-2300.json\`. Reproduce the recording with \`CAPTURE_DIR=/path/to/empty/folder node judge-record.mjs\` (Chrome and Node 26). No final public video URL is claimed.
