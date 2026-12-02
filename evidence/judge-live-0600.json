@@ -1,0 +1,126 @@
+{
+  "kind": "live browser recording; sampled frames, scripted interactions, no wallet or payment",
+  "checks": [
+    {
+      "scenario": 0,
+      "action": "SELL_PROPOSAL",
+      "label": "Healthy exit",
+      "runId": "0bdd4d04-ef55-4cec-8fd0-56d0383610f6",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "scenario": 1,
+      "action": "HOLD",
+      "label": "Stale reference",
+      "runId": "ff4f3750-0eb5-4445-a6d0-c290e3423847",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "scenario": 3,
+      "action": "HOLD",
+      "label": "Low liquidity",
+      "runId": "cb611985-b8d1-4ae9-8869-f878d806b63c",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    }
+  ],
+  "segments": [
+    {
+      "start": 0,
+      "end": 29,
+      "label": "Healthy exit"
+    },
+    {
+      "start": 29,
+      "end": 51,
+      "label": "Stale reference"
+    },
+    {
+      "start": 51,
+      "end": 74,
+      "label": "Low liquidity"
+    },
+    {
+      "start": 74,
+      "end": 153,
+      "label": "Actual read-only chain check"
+    }
+  ],
+  "sponsor": {
+    "status": "Chain 133 \u00b7 block 0x22d6458 \u00b7 NOT EXECUTED",
+    "summary": "USDT fee 500: 2883503140950997102 raw output units | USDT fee 3000: 65689574035730523847 raw output units",
+    "proof": {
+      "project": "ExitPilot",
+      "mode": "LIVE_TESTNET_READ_ONLY",
+      "chainId": 133,
+      "block": "0x22d6458",
+      "blockHash": "0x0b6d8c34823706155f7e8c968d8831768e0d34209a81da485a66465ad007b9c0",
+      "bytes": {
+        "factory": 24535,
+        "quoter": 8273,
+        "router": 24497,
+        "WHSK": 3143,
+        "USDT": 1814,
+        "USDCe": 1852
+      },
+      "rows": [
+        {
+          "token": "USDT",
+          "fee": 100,
+          "status": "NO_POOL"
+        },
+        {
+          "token": "USDT",
+          "fee": 500,
+          "pool": "0xff2b7e501c870980bf5641b4a70d0f9fb0f6f6ab",
+          "status": "QUOTE_ONLY",
+          "inRaw": "1000000000000000000",
+          "outRaw": "2883503140950997102",
+          "gas": "269192"
+        },
+        {
+          "token": "USDT",
+          "fee": 3000,
+          "pool": "0xc076fb478b77633736738579c7f48d2539604a50",
+          "status": "QUOTE_ONLY",
+          "inRaw": "1000000000000000000",
+          "outRaw": "65689574035730523847",
+          "gas": "82562"
+        },
+        {
+          "token": "USDT",
+          "fee": 10000,
+          "pool": "0xecb84943b34b31a0ead637d073bf6ab891c277fc",
+          "status": "QUOTE_UNAVAILABLE",
+          "reason": "RPC failure 3"
+        },
+        {
+          "token": "USDCe",
+          "fee": 100,
+          "status": "NO_POOL"
+        },
+        {
+          "token": "USDCe",
+          "fee": 500,
+          "status": "NO_POOL"
+        },
+        {
+          "token": "USDCe",
+          "fee": 3000,
+          "status": "NO_POOL"
+        },
+        {
+          "token": "USDCe",
+          "fee": 10000,
+          "status": "NO_POOL"
+        }
+      ],
+      "execution": "NOT_EXECUTED",
+      "note": "Hypothetical quote only; no position, wallet, signature or transaction; no production price inference."
+    }
+  },
+  "frames": 154,
+  "elapsedMs": 39306
+}

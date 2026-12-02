@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:12,000
+ExitPilot protects an existing holding. With synthetic market inputs, fresh evidence and sufficient liquidity allow a sell proposal, not a trade.
+
+2
+00:00:12,000 --> 00:00:24,000
+When the reference becomes stale, the same workflow returns hold. It refuses to act on outdated market evidence.
+
+3
+00:00:24,000 --> 00:00:36,000
+Low liquidity also blocks the proposed exit. The risk guard takes priority over the suggested action.
+
+4
+00:00:36,000 --> 00:00:48,000
+Now we query actual H S K Swap testnet sell quotes. These are read-only estimates. No transaction was signed or executed.
