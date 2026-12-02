@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {report} from './snapshot-report.mjs';
+test('read-only report preserves block and fails closed on disagreement',()=>{const b={number:'0x1',hash:'0x'+'a'.repeat(64),timestamp:'0x64'};const r=report({block:b,referenceBlock:{...b,hash:'0x'+'b'.repeat(64)},now:101,h:{updated:99},q:{}});assert.equal(r.ageSeconds,1);assert.equal(r.oracleAgeSeconds,2);assert.equal(r.decision.action,'HOLD');assert.equal(r.execution,'NOT_AUTHORIZED')});
