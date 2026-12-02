@@ -1,0 +1,10 @@
+{
+  "mode": "TESTNET_PUBLIC_READ_ONLY",
+  "chainId": 133,
+  "block": "0x22d2559",
+  "blockHash": "0x0557c096f099e988ef069ec44c95c668fd47d5073953e134b28ebef6b63da3ed",
+  "ageSeconds": -3,
+  "gasWei": "1001000000",
+  "execution": "NOT_EXECUTED",
+  "dexRoute": "NOT_VERIFIED"
+}

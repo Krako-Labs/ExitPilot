@@ -79,3 +79,10 @@ The current market workflow also checks the quoted block hash and timestamp acro
 ## 20:00 KST regression checkpoint
 
 Reject malformed/noncanonical RPC block timestamps before using freshness evidence. No execution. Reproduce with node --test *.test.mjs. Evidence: evidence/tests-2000.tap. No wallet use, order, signing, submission or settlement.
+
+
+## Submission preparation
+
+See [submission draft and video outline](SUBMISSION_DRAFT.md). Initial submission testnet and later mainnet requirements are separate. No actual transaction or payment is claimed.
+
+Run `node testnet-preflight.mjs` for public HashKey testnet chain/block/gas verification; not a DEX route or execution.
