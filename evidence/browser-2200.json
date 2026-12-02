@@ -1,0 +1,133 @@
+{
+  "browser": "Chrome CDP",
+  "checks": [
+    {
+      "width": 1200,
+      "action": "SELL_PROPOSAL",
+      "label": "Healthy exit",
+      "runId": "d7b17d2f-7afc-4288-80a0-33a84dff3535",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Stale reference",
+      "runId": "d0bd4eb5-8512-49a1-be58-be323704ddef",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Price disagreement",
+      "runId": "d4a62837-d7b9-4839-9cda-b6f258317be3",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Low liquidity",
+      "runId": "3ed528bc-8e14-417b-9225-a9cf9630fa01",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Normal price",
+      "runId": "cb417be1-1f27-48bc-8bc8-979195154a79",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "EXIT_PROPOSAL",
+      "label": "Bound snapshot",
+      "runId": "55ce9733-b7d8-47f3-888e-5333868a861c",
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Conflicting block",
+      "runId": "62e273a9-7c4c-4b75-8ddd-b36e4552aa81",
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Stale block",
+      "runId": "d1d5f685-d36d-4bce-81e7-9295c1dd6013",
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "SELL_PROPOSAL",
+      "label": "Healthy exit",
+      "runId": "51d0807d-d607-4f81-80a0-d8d759b639cd",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Stale reference",
+      "runId": "e6226018-eda2-47dc-9fde-13df9aa3288b",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Price disagreement",
+      "runId": "f5578492-fef8-4351-8e8a-a54aa2b030fd",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Low liquidity",
+      "runId": "c54d0659-898e-47f8-9e0c-63ec61ba5de7",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Normal price",
+      "runId": "0b399a48-6474-48cc-9f65-185c4ab5604a",
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "EXIT_PROPOSAL",
+      "label": "Bound snapshot",
+      "runId": "d1177b63-a978-45b8-9af1-73c3a33a858f",
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Conflicting block",
+      "runId": "af5fefaf-bd87-4310-b4d6-384f3a0fec45",
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Stale block",
+      "runId": "70dad7cc-96d2-40c3-8527-43cebecf2087",
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    }
+  ]
+}
