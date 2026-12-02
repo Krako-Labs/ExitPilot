@@ -1,0 +1,40 @@
+{
+  "browser": "Chrome CDP",
+  "desktopAndMobileLayout": true,
+  "status": "Completed read/local workflow · 872fa2f9-65c5-49ff-941b-4ba03402c566",
+  "proof": {
+    "runId": "872fa2f9-65c5-49ff-941b-4ba03402c566",
+    "at": "2026-12-02T04:57:44.889Z",
+    "mode": "CURRENT_READ_OR_LOCAL_WORKFLOW_NO_REAL_PAYMENT_OR_TRADE",
+    "result": {
+      "mode": "PUBLIC_READ_ONLY",
+      "block": "0x1d7cde0",
+      "hash": "0xdd1930e1d8d82f360052206b0be2fb70a43a95d02bd19509eb062dac5b2c971b",
+      "at": "2026-12-02T04:57:35.883Z",
+      "pairs": [
+        {
+          "symbol": "USDC",
+          "pool": "0xb580d654ce892181937aac80ea165950cb7d0e02",
+          "fee": 3000,
+          "oneRaw": "42274",
+          "tenRaw": "70990",
+          "impactBps": 8321,
+          "sizeCheck": "HOLD_SIZE_IMPACT",
+          "execution": "NOT_AUTHORIZED"
+        },
+        {
+          "symbol": "USDT",
+          "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+          "fee": 3000,
+          "oneRaw": "80213",
+          "tenRaw": "802128",
+          "impactBps": 1,
+          "sizeCheck": "WITHIN_BOUND",
+          "execution": "NOT_AUTHORIZED"
+        }
+      ],
+      "decision": "HOLD_UNTIL_ORACLE_GAS_AND_WALLET_GATES",
+      "limit": "Same-asset independent quotes, not trade execution. USDT parity and gas not verified."
+    }
+  }
+}

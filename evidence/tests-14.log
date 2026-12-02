@@ -1,0 +1,156 @@
+TAP version 13
+# Subtest: model selection is a closed enum and never a command
+ok 1 - model selection is a closed enum and never a command
+  ---
+  duration_ms: 2.60575
+  type: 'test'
+  ...
+# Subtest: risk exit is bounded
+ok 2 - risk exit is bounded
+  ---
+  duration_ms: 0.566875
+  type: 'test'
+  ...
+# Subtest: stale and future evidence blocked
+ok 3 - stale and future evidence blocked
+  ---
+  duration_ms: 0.086042
+  type: 'test'
+  ...
+# Subtest: thin liquidity or excess slippage blocked
+ok 4 - thin liquidity or excess slippage blocked
+  ---
+  duration_ms: 0.069916
+  type: 'test'
+  ...
+# Subtest: below drawdown threshold stays put
+ok 5 - below drawdown threshold stays put
+  ---
+  duration_ms: 0.055917
+  type: 'test'
+  ...
+# Subtest: invalid / empty position blocked
+ok 6 - invalid / empty position blocked
+  ---
+  duration_ms: 0.126625
+  type: 'test'
+  ...
+# Subtest: current endpoint reruns, rejects concurrent/cross-origin calls and fails closed
+ok 7 - current endpoint reruns, rejects concurrent/cross-origin calls and fails closed
+  ---
+  duration_ms: 122.239291
+  type: 'test'
+  ...
+# Subtest: judge demo cases execute the real local workflow
+ok 8 - judge demo cases execute the real local workflow
+  ---
+  duration_ms: 1.069916
+  type: 'test'
+  ...
+# {"scenarios":8,"actions":["SELL_PROPOSAL","HOLD","HOLD","HOLD","HOLD","EXIT_PROPOSAL","HOLD","HOLD"],"rerun":true,"negativeRoutes":3}
+# Subtest: interactive loopback endpoint executes every fixture on demand
+ok 9 - interactive loopback endpoint executes every fixture on demand
+  ---
+  duration_ms: 149.470917
+  type: 'test'
+  ...
+# Subtest: bounded proposal and no execution
+ok 10 - bounded proposal and no execution
+  ---
+  duration_ms: 0.529458
+  type: 'test'
+  ...
+# Subtest: rejects stale and low quote
+ok 11 - rejects stale and low quote
+  ---
+  duration_ms: 0.087584
+  type: 'test'
+  ...
+# Subtest: rejects wrong pair or malformed ABI, forbidden RPC
+ok 12 - rejects wrong pair or malformed ABI, forbidden RPC
+  ---
+  duration_ms: 63.048375
+  type: 'test'
+  ...
+# Subtest: freshness and size-specific quote diagnostic without authorization
+ok 13 - freshness and size-specific quote diagnostic without authorization
+  ---
+  duration_ms: 0.499583
+  type: 'test'
+  ...
+# Subtest: size guard compares only matching pool and currency
+ok 14 - size guard compares only matching pool and currency
+  ---
+  duration_ms: 0.863625
+  type: 'test'
+  ...
+# Subtest: read-only report preserves block and fails closed on disagreement
+ok 15 - read-only report preserves block and fails closed on disagreement
+  ---
+  duration_ms: 0.963458
+  type: 'test'
+  ...
+# Subtest: one bound snapshot can propose; never executes
+ok 16 - one bound snapshot can propose; never executes
+  ---
+  duration_ms: 0.695542
+  type: 'test'
+  ...
+# Subtest: same valid price but wrong block, stale block, wrong feed or excess size fail closed
+ok 17 - same valid price but wrong block, stale block, wrong feed or excess size fail closed
+  ---
+  duration_ms: 3.427167
+  type: 'test'
+  ...
+# Subtest: stable exit discovery distinguishes absent pools, failed reads and zero quotes
+ok 18 - stable exit discovery distinguishes absent pools, failed reads and zero quotes
+  ---
+  duration_ms: 1.181958
+  type: 'test'
+  ...
+# [{"kind":"healthy","fixedStopProposal":true,"guarded":"SELL_PROPOSAL"},{"kind":"stale","fixedStopProposal":true,"guarded":"HOLD"},{"kind":"disagreement","fixedStopProposal":true,"guarded":"HOLD"},{"kind":"wrong-size","fixedStopProposal":true,"guarded":"HOLD"},{"kind":"expensive","fixedStopProposal":true,"guarded":"HOLD"},{"kind":"no-trigger","fixedStopProposal":false,"guarded":"HOLD"}]
+# Subtest: bounded quote-bound proposal, never executes
+ok 19 - bounded quote-bound proposal, never executes
+  ---
+  duration_ms: 0.894792
+  type: 'test'
+  ...
+# Subtest: stale reference and stale quote independently block
+ok 20 - stale reference and stale quote independently block
+  ---
+  duration_ms: 0.105333
+  type: 'test'
+  ...
+# Subtest: disagreement and impersonated source block
+ok 21 - disagreement and impersonated source block
+  ---
+  duration_ms: 30.929458
+  type: 'test'
+  ...
+# Subtest: wrong route, size, or token block
+ok 22 - wrong route, size, or token block
+  ---
+  duration_ms: 0.5645
+  type: 'test'
+  ...
+# Subtest: minimum output and total price impact enforced
+ok 23 - minimum output and total price impact enforced
+  ---
+  duration_ms: 0.163458
+  type: 'test'
+  ...
+# Subtest: same-input fixed-stop baseline comparison (synthetic)
+ok 24 - same-input fixed-stop baseline comparison (synthetic)
+  ---
+  duration_ms: 0.548041
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 550.174541
