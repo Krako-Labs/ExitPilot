@@ -35,3 +35,7 @@ Run `node route-diagnostic.mjs`. Compares quotes at fixed sizes and checks publi
 ### 12/2 11:00 KST — read-only supported-token route discovery
 
 Run `node stable-exit-scan.mjs`. Evidence: `evidence/run-11.json`. Official token addresses: https://docs.hskchain.net/docs/Build-on-HashKey-Chain/Token-Contracts ; factory and quoter address facts from @hskswap/sdk-core 1.0.3 (MIT metadata, no imported package source). No trade execution, wallet or HSP.
+
+## Local AI scenario inspection (12:00 KST)
+
+Run `node ai-inspect.mjs` with the existing local Ollama gemma3:4b model. The model selects a predefined diagnostic, not a transaction, payment, or device command. Deterministic fixture guards remain authoritative. Evidence: evidence/ai-12.json. Common small local inference adapter; separate scenario logic. Not live autonomous execution.

@@ -1,0 +1,100 @@
+{
+  "mode": "LOCAL_DEMO_ONLY",
+  "results": [
+    {
+      "request": "Inspect a sharp decline with current matching feeds and enough capacity.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:17.372302Z",
+      "raw": "2\n",
+      "evalCount": 3,
+      "totalDurationNs": 230982917,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "Price disagreement",
+        "baseline": "SELL_PROPOSAL",
+        "guarded": {
+          "action": "HOLD",
+          "reason": "source-disagreement",
+          "mode": "SIMULATION"
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    },
+    {
+      "request": "Inspect an old reference quote.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:17.536628Z",
+      "raw": "1\n",
+      "evalCount": 3,
+      "totalDurationNs": 157606083,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "Stale reference",
+        "baseline": "SELL_PROPOSAL",
+        "guarded": {
+          "action": "HOLD",
+          "reason": "stale",
+          "mode": "SIMULATION"
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    },
+    {
+      "request": "Inspect two conflicting prices.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:17.692837Z",
+      "raw": "2\n",
+      "evalCount": 3,
+      "totalDurationNs": 153758000,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "Price disagreement",
+        "baseline": "SELL_PROPOSAL",
+        "guarded": {
+          "action": "HOLD",
+          "reason": "source-disagreement",
+          "mode": "SIMULATION"
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    },
+    {
+      "request": "Inspect a shallow pool.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:17.847816Z",
+      "raw": "3\n",
+      "evalCount": 3,
+      "totalDurationNs": 152902750,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "Low liquidity",
+        "baseline": "SELL_PROPOSAL",
+        "guarded": {
+          "action": "HOLD",
+          "reason": "execution-risk",
+          "mode": "SIMULATION"
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    },
+    {
+      "request": "Inspect a normal price without a large decline.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:18.003118Z",
+      "raw": "4\n",
+      "evalCount": 3,
+      "totalDurationNs": 153391667,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "Normal price",
+        "baseline": "HOLD",
+        "guarded": {
+          "action": "HOLD",
+          "reason": "threshold",
+          "mode": "SIMULATION"
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    }
+  ]
+}

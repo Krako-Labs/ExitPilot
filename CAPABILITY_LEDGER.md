@@ -28,3 +28,7 @@ Added snapshot-report.mjs, regression test, actual execution evidence. No actual
 - 10:00: public aggregate timestamp / read-only size diagnostic; does not authorize any proposal or trade.
 
 - 11:00: stable-exit-scan.mjs actual public RPC route discovery; no wallet or spend, no live trade. See evidence/run-11.json and tests-11.log.
+
+## 12:00 AI diagnostic checkpoint
+
+Local inference selects bounded fixture scenario; output enum checked, unknown rejected. See evidence/ai-12.json and tests-12.log. No AI authorization or live wallet/settlement.
