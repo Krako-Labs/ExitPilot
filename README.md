@@ -1,5 +1,20 @@
 # ExitPilot
 
+Compare a fixed-stop baseline with a bounded exit decision. Healthy fixture → sell proposal; stale data or low liquidity → HOLD.
+
+HSK Chain Horizon Hackathon Seoul 2026 · Trading · Team Krako.
+
+**Start here:** Node.js 26, `node preview.mjs` → open the printed loopback URL. This is a fixture-only preview that runs real local project code, not a live transaction. Public HSKSwap mainnet quote reads and local AI review were previously recorded; HashKey Testnet RPC was verified. No swap or actual position.
+
+- [Judge preview](PREVIEW.md) — isolated scenario execution
+- [Submission preparation](SUBMISSION_DRAFT.md) — entry draft, evidence limits and approval gates
+- [Current evidence](CURRENT_STATUS.md) — reproducible checks and current blockers
+
+<br />
+
+## Development history (dated checkpoints)
+
+
 Bounded exit decision on a risky holding; no action on stale, invalid, costly or insufficient liquidity data.
 
 HSK Seoul 2026, Track 1 Trading. Local decision spike only: not a production service, not live payment/trading. Run `node --test core.test.mjs`. See run card, concept comparison, capability ledger and evidence. Reject stale/noisy input; bounded sell proposal on a controlled synthetic drawdown. Real HSKSwap quote/execution, LLM, wallet and performance remain pending.

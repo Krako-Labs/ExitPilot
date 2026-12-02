@@ -1,0 +1,156 @@
+{
+  "browser": "Chrome CDP",
+  "checks": [
+    {
+      "width": 1200,
+      "action": "SELL_PROPOSAL",
+      "label": "Healthy exit",
+      "runId": "86b4bfb8-8f3c-479e-85eb-648e11eb5396",
+      "scenarioId": 0,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Stale reference",
+      "runId": "f2ca5e04-8848-447f-ab3f-4b10271783bd",
+      "scenarioId": 1,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Price disagreement",
+      "runId": "aea17f46-5f80-4132-9941-b84cb96fb515",
+      "scenarioId": 2,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Low liquidity",
+      "runId": "9db036c7-267c-4bed-849a-cf8b39379967",
+      "scenarioId": 3,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Normal price",
+      "runId": "b16b1a2b-6178-4c9e-bb01-fd1269647c1a",
+      "scenarioId": 4,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "EXIT_PROPOSAL",
+      "label": "Bound snapshot",
+      "runId": "7d537458-52bc-47ee-8909-e02fa148bf2d",
+      "scenarioId": 5,
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Conflicting block",
+      "runId": "b90745f1-bde1-4cef-923f-fb0dc1f58a32",
+      "scenarioId": 6,
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Stale block",
+      "runId": "6360b6e5-ccad-431a-b1c7-538e4ddd5cf8",
+      "scenarioId": 7,
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "SELL_PROPOSAL",
+      "label": "Healthy exit",
+      "runId": "e6bae333-3454-4d01-8e71-7bd416a8792c",
+      "scenarioId": 0,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Stale reference",
+      "runId": "615d7509-85fb-40b7-bfec-0b105db45dbe",
+      "scenarioId": 1,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Price disagreement",
+      "runId": "0edcfb5b-3b8e-426f-878a-a1b418b2dd6c",
+      "scenarioId": 2,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Low liquidity",
+      "runId": "9add1cee-bfe0-4717-915a-426dd63ecb46",
+      "scenarioId": 3,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Normal price",
+      "runId": "4fac3bd3-5612-4844-aa6e-eaf5663cbb21",
+      "scenarioId": 4,
+      "evidence": "Evidence: SYNTHETIC_TRADING_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "EXIT_PROPOSAL",
+      "label": "Bound snapshot",
+      "runId": "92de7d91-222c-405e-aa5a-6eafc8ebd9bd",
+      "scenarioId": 5,
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Conflicting block",
+      "runId": "5e8cd0eb-ef5f-4753-a37e-a05e31709a2e",
+      "scenarioId": 6,
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Stale block",
+      "runId": "c5210017-17f4-48c7-9b8b-2e16309ca2f7",
+      "scenarioId": 7,
+      "evidence": "Evidence: SYNTHETIC_SNAPSHOT",
+      "overflow": false
+    }
+  ],
+  "staleSelectionCleared": {
+    "proof": "",
+    "decision": "",
+    "evidence": "",
+    "baseline": "",
+    "status": "Scenario changed · run to see its result"
+  }
+}
