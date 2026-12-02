@@ -1,0 +1,75 @@
+{
+  "browser": "Chrome CDP",
+  "desktopAndMobileLayout": true,
+  "status": "Chain 133 · block 0x22d72b3 · NOT EXECUTED",
+  "summary": "USDT fee 500: 2883503140950997102 raw output units | USDT fee 3000: 65689574035730523847 raw output units",
+  "proof": {
+    "project": "ExitPilot",
+    "mode": "LIVE_TESTNET_READ_ONLY",
+    "chainId": 133,
+    "block": "0x22d72b3",
+    "blockHash": "0x4da4d0fa57df7d42e188dc8e4c966a89e0fe9818ccd6db36fe9ce3cf9d503e39",
+    "bytes": {
+      "factory": 24535,
+      "quoter": 8273,
+      "router": 24497,
+      "WHSK": 3143,
+      "USDT": 1814,
+      "USDCe": 1852
+    },
+    "rows": [
+      {
+        "token": "USDT",
+        "fee": 100,
+        "status": "NO_POOL"
+      },
+      {
+        "token": "USDT",
+        "fee": 500,
+        "pool": "0xff2b7e501c870980bf5641b4a70d0f9fb0f6f6ab",
+        "status": "QUOTE_ONLY",
+        "inRaw": "1000000000000000000",
+        "outRaw": "2883503140950997102",
+        "gas": "269192"
+      },
+      {
+        "token": "USDT",
+        "fee": 3000,
+        "pool": "0xc076fb478b77633736738579c7f48d2539604a50",
+        "status": "QUOTE_ONLY",
+        "inRaw": "1000000000000000000",
+        "outRaw": "65689574035730523847",
+        "gas": "82562"
+      },
+      {
+        "token": "USDT",
+        "fee": 10000,
+        "pool": "0xecb84943b34b31a0ead637d073bf6ab891c277fc",
+        "status": "QUOTE_UNAVAILABLE",
+        "reason": "RPC failure 3"
+      },
+      {
+        "token": "USDCe",
+        "fee": 100,
+        "status": "NO_POOL"
+      },
+      {
+        "token": "USDCe",
+        "fee": 500,
+        "status": "NO_POOL"
+      },
+      {
+        "token": "USDCe",
+        "fee": 3000,
+        "status": "NO_POOL"
+      },
+      {
+        "token": "USDCe",
+        "fee": 10000,
+        "status": "NO_POOL"
+      }
+    ],
+    "execution": "NOT_EXECUTED",
+    "note": "Hypothetical quote only; no position, wallet, signature or transaction; no production price inference."
+  }
+}

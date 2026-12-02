@@ -1,0 +1,278 @@
+TAP version 13
+# Subtest: model selection is a closed enum and never a command
+ok 1 - model selection is a closed enum and never a command
+  ---
+  duration_ms: 3.114041
+  type: 'test'
+  ...
+# Subtest: risk exit is bounded
+ok 2 - risk exit is bounded
+  ---
+  duration_ms: 0.457166
+  type: 'test'
+  ...
+# Subtest: stale and future evidence blocked
+ok 3 - stale and future evidence blocked
+  ---
+  duration_ms: 0.078459
+  type: 'test'
+  ...
+# Subtest: thin liquidity or excess slippage blocked
+ok 4 - thin liquidity or excess slippage blocked
+  ---
+  duration_ms: 0.070958
+  type: 'test'
+  ...
+# Subtest: below drawdown threshold stays put
+ok 5 - below drawdown threshold stays put
+  ---
+  duration_ms: 0.053584
+  type: 'test'
+  ...
+# Subtest: invalid / empty position blocked
+ok 6 - invalid / empty position blocked
+  ---
+  duration_ms: 0.129
+  type: 'test'
+  ...
+# Subtest: current endpoint reruns, rejects concurrent/cross-origin calls and fails closed
+ok 7 - current endpoint reruns, rejects concurrent/cross-origin calls and fails closed
+  ---
+  duration_ms: 100.984833
+  type: 'test'
+  ...
+# Subtest: judge demo cases execute the real local workflow
+ok 8 - judge demo cases execute the real local workflow
+  ---
+  duration_ms: 1.087417
+  type: 'test'
+  ...
+# Subtest: gas cost can consume a meaningful fraction of exit quote
+ok 9 - gas cost can consume a meaningful fraction of exit quote
+  ---
+  duration_ms: 0.494167
+  type: 'test'
+  ...
+# Subtest: missing, wrong stablecoin and unsafe amount cannot pass
+ok 10 - missing, wrong stablecoin and unsafe amount cannot pass
+  ---
+  duration_ms: 0.089959
+  type: 'test'
+  ...
+# Subtest: passing proxy still cannot trade
+ok 11 - passing proxy still cannot trade
+  ---
+  duration_ms: 0.067625
+  type: 'test'
+  ...
+# {"scenarios":8,"actions":["SELL_PROPOSAL","HOLD","HOLD","HOLD","HOLD","EXIT_PROPOSAL","HOLD","HOLD"],"rerun":true,"negativeRoutes":3}
+# Subtest: interactive loopback endpoint executes every fixture on demand
+ok 12 - interactive loopback endpoint executes every fixture on demand
+  ---
+  duration_ms: 68.062458
+  type: 'test'
+  ...
+# {"manifestFiles":12,"checks":"clean runtime; existing destination; modified; extra; missing; symlink; restored","previewTest":"{\\"actions\\":[\\"SELL_PROPOSAL\\",\\"HOLD\\",\\"HOLD\\",\\"HOLD\\",\\"HOLD\\",\\"EXIT_PROPOSAL\\",\\"HOLD\\",\\"HOLD\\"],\\"operatorRoutesBlocked\\":7,\\"rerun\\":true}\\n✔ isolated preview executes core scenarios and rejects operator routes (34.166875ms)\\nℹ tests 1\\nℹ suites 0\\nℹ pass 1\\nℹ fail 0\\nℹ cancelled 0\\nℹ skipped 0\\nℹ todo 0\\nℹ duration_ms 55.494\\n"}
+# Subtest: private export runs from clean directory, refuses overwrite, and detects missing/extra/tampered files
+ok 13 - private export runs from clean directory, refuses overwrite, and detects missing/extra/tampered files
+  ---
+  duration_ms: 399.362958
+  type: 'test'
+  ...
+# Subtest: judge demo explains comparison and exposes honest evidence mode
+ok 14 - judge demo explains comparison and exposes honest evidence mode
+  ---
+  duration_ms: 31.257334
+  type: 'test'
+  ...
+# Subtest: bounded proposal and no execution
+ok 15 - bounded proposal and no execution
+  ---
+  duration_ms: 0.495958
+  type: 'test'
+  ...
+# Subtest: rejects stale and low quote
+ok 16 - rejects stale and low quote
+  ---
+  duration_ms: 0.085708
+  type: 'test'
+  ...
+# Subtest: rejects wrong pair or malformed ABI, forbidden RPC
+ok 17 - rejects wrong pair or malformed ABI, forbidden RPC
+  ---
+  duration_ms: 0.787542
+  type: 'test'
+  ...
+# Subtest: fresh quote cannot override missing valuation or gas
+ok 18 - fresh quote cannot override missing valuation or gas
+  ---
+  duration_ms: 0.501708
+  type: 'test'
+  ...
+# Subtest: stale or inconsistent evidence fails closed
+ok 19 - stale or inconsistent evidence fails closed
+  ---
+  duration_ms: 0.080542
+  type: 'test'
+  ...
+# Subtest: native gas arithmetic stays exact and non-executable
+ok 20 - native gas arithmetic stays exact and non-executable
+  ---
+  duration_ms: 0.461916
+  type: 'test'
+  ...
+# Subtest: invalid and absent gas evidence fails closed
+ok 21 - invalid and absent gas evidence fails closed
+  ---
+  duration_ms: 0.094167
+  type: 'test'
+  ...
+# {"actions":["SELL_PROPOSAL","HOLD","HOLD","HOLD","HOLD","EXIT_PROPOSAL","HOLD","HOLD"],"operatorRoutesBlocked":7,"rerun":true}
+# Subtest: isolated preview executes core scenarios and rejects operator routes
+ok 22 - isolated preview executes core scenarios and rejects operator routes
+  ---
+  duration_ms: 86.795875
+  type: 'test'
+  ...
+# Subtest: matched recent block never authorizes trade
+ok 23 - matched recent block never authorizes trade
+  ---
+  duration_ms: 0.8175
+  type: 'test'
+  ...
+# Subtest: mismatch, future, stale, malformed and RPC failure hold
+ok 24 - mismatch, future, stale, malformed and RPC failure hold
+  ---
+  duration_ms: 0.203708
+  type: 'test'
+  ...
+# Subtest: non-canonical or non-string timestamps never validate
+ok 25 - non-canonical or non-string timestamps never validate
+  ---
+  duration_ms: 0.089
+  type: 'test'
+  ...
+# Subtest: freshness and size-specific quote diagnostic without authorization
+ok 26 - freshness and size-specific quote diagnostic without authorization
+  ---
+  duration_ms: 0.513583
+  type: 'test'
+  ...
+# Subtest: size guard compares only matching pool and currency
+ok 27 - size guard compares only matching pool and currency
+  ---
+  duration_ms: 0.831417
+  type: 'test'
+  ...
+# Subtest: read-only report preserves block and fails closed on disagreement
+ok 28 - read-only report preserves block and fails closed on disagreement
+  ---
+  duration_ms: 0.5
+  type: 'test'
+  ...
+# Subtest: one bound snapshot can propose; never executes
+ok 29 - one bound snapshot can propose; never executes
+  ---
+  duration_ms: 0.577333
+  type: 'test'
+  ...
+# Subtest: same valid price but wrong block, stale block, wrong feed or excess size fail closed
+ok 30 - same valid price but wrong block, stale block, wrong feed or excess size fail closed
+  ---
+  duration_ms: 0.916625
+  type: 'test'
+  ...
+# Subtest: write methods and malformed evidence blocked
+ok 31 - write methods and malformed evidence blocked
+  ---
+  duration_ms: 0.852708
+  type: 'test'
+  ...
+# Subtest: absence of pools never becomes executable route
+ok 32 - absence of pools never becomes executable route
+  ---
+  duration_ms: 0.297167
+  type: 'test'
+  ...
+# Subtest: missing contract or inconsistent block rejected
+ok 33 - missing contract or inconsistent block rejected
+  ---
+  duration_ms: 2.956708
+  type: 'test'
+  ...
+# Subtest: sponsor UI exposes read-only evidence and rejects wrong chain, execution claims and request bodies
+ok 34 - sponsor UI exposes read-only evidence and rejects wrong chain, execution claims and request bodies
+  ---
+  duration_ms: 30.890875
+  type: 'test'
+  ...
+# Subtest: stable exit discovery distinguishes absent pools, failed reads and zero quotes
+ok 35 - stable exit discovery distinguishes absent pools, failed reads and zero quotes
+  ---
+  duration_ms: 1.075208
+  type: 'test'
+  ...
+# Subtest: testnet preflight is not a DEX trade
+ok 36 - testnet preflight is not a DEX trade
+  ---
+  duration_ms: 0.515
+  type: 'test'
+  ...
+# Subtest: reject mainnet, malformed, stale and future blocks and zero gas
+ok 37 - reject mainnet, malformed, stale and future blocks and zero gas
+  ---
+  duration_ms: 0.234333
+  type: 'test'
+  ...
+# Subtest: testnet UI executes read-only check and refuses mainnet or execution claims
+ok 38 - testnet UI executes read-only check and refuses mainnet or execution claims
+  ---
+  duration_ms: 21.640417
+  type: 'test'
+  ...
+# [{"kind":"healthy","fixedStopProposal":true,"guarded":"SELL_PROPOSAL"},{"kind":"stale","fixedStopProposal":true,"guarded":"HOLD"},{"kind":"disagreement","fixedStopProposal":true,"guarded":"HOLD"},{"kind":"wrong-size","fixedStopProposal":true,"guarded":"HOLD"},{"kind":"expensive","fixedStopProposal":true,"guarded":"HOLD"},{"kind":"no-trigger","fixedStopProposal":false,"guarded":"HOLD"}]
+# Subtest: bounded quote-bound proposal, never executes
+ok 39 - bounded quote-bound proposal, never executes
+  ---
+  duration_ms: 0.612208
+  type: 'test'
+  ...
+# Subtest: stale reference and stale quote independently block
+ok 40 - stale reference and stale quote independently block
+  ---
+  duration_ms: 0.105666
+  type: 'test'
+  ...
+# Subtest: disagreement and impersonated source block
+ok 41 - disagreement and impersonated source block
+  ---
+  duration_ms: 1.832375
+  type: 'test'
+  ...
+# Subtest: wrong route, size, or token block
+ok 42 - wrong route, size, or token block
+  ---
+  duration_ms: 0.136667
+  type: 'test'
+  ...
+# Subtest: minimum output and total price impact enforced
+ok 43 - minimum output and total price impact enforced
+  ---
+  duration_ms: 0.117209
+  type: 'test'
+  ...
+# Subtest: same-input fixed-stop baseline comparison (synthetic)
+ok 44 - same-input fixed-stop baseline comparison (synthetic)
+  ---
+  duration_ms: 1.210584
+  type: 'test'
+  ...
+1..44
+# tests 44
+# suites 0
+# pass 44
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 474.24525
