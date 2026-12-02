@@ -31,7 +31,9 @@ Open the printed loopback address. Compare live exit routes. See the README for 
 
 ## Evidence and limits
 
-Public HSK mainnet quote reads plus local AI; testnet connectivity separately verified. No swap or actual position.
+Actual HSKSwap testnet (chain 133) read-only sell quotes shown in Chrome on Dec 3, 04:00 KST. No swap or actual position. Local AI review is a separate historical diagnostic. See [read-only sponsor UI evidence](evidence/sponsor-ui-0400.json).
+
+Private fixture preview export: [instructions](JUDGE_BUNDLE.md). No public deployment.
 
 Separate read-only chain data, synthetic inputs, actual local work, and settlement evidence. The event-authored presentation and transport patterns are shared across the four builds and must be disclosed; shared-helper eligibility remains subject to organizer rules. No copied prior winner implementation is claimed.
 
