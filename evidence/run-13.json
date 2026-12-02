@@ -1,0 +1,30 @@
+{
+  "mode": "PUBLIC_READ_ONLY",
+  "block": "0x1d7c7c5",
+  "hash": "0xf8173bef7abe8498d5c7c0cf6f812ca8cc428ca0da99f10bc3a3a3534f706457",
+  "at": "2026-12-02T04:05:30.595Z",
+  "pairs": [
+    {
+      "symbol": "USDC",
+      "pool": "0xb580d654ce892181937aac80ea165950cb7d0e02",
+      "fee": 3000,
+      "oneRaw": "42274",
+      "tenRaw": "70990",
+      "impactBps": 8321,
+      "sizeCheck": "HOLD_SIZE_IMPACT",
+      "execution": "NOT_AUTHORIZED"
+    },
+    {
+      "symbol": "USDT",
+      "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+      "fee": 3000,
+      "oneRaw": "80213",
+      "tenRaw": "802128",
+      "impactBps": 1,
+      "sizeCheck": "WITHIN_BOUND",
+      "execution": "NOT_AUTHORIZED"
+    }
+  ],
+  "decision": "HOLD_UNTIL_ORACLE_GAS_AND_WALLET_GATES",
+  "limit": "Same-asset independent quotes, not trade execution. USDT parity and gas not verified."
+}

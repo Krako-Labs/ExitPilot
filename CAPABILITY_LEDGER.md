@@ -32,3 +32,7 @@ Added snapshot-report.mjs, regression test, actual execution evidence. No actual
 ## 12:00 AI diagnostic checkpoint
 
 Local inference selects bounded fixture scenario; output enum checked, unknown rejected. See evidence/ai-12.json and tests-12.log. No AI authorization or live wallet/settlement.
+
+## 13:00 bounded workflow
+
+Run: `node route-size-guard.mjs`. See evidence/run-13.json and .exit; no wallet, HSP or real settlement. Browser QA is existing UI, not the new CLI.
