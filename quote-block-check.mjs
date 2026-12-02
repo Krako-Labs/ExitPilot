@@ -1,6 +1,7 @@
 import {rpc} from './hsk-read.mjs';
 export function assess(primary,secondary,now=Math.floor(Date.now()/1000)){
  try{if(!primary||!secondary||!/^0x[0-9a-f]{64}$/i.test(primary.hash)||!/^0x[0-9a-f]+$/i.test(primary.number)||primary.hash!==secondary.hash||primary.number!==secondary.number||primary.timestamp!==secondary.timestamp)throw Error('mismatch');
+ if(typeof primary.timestamp!=='string'||!/^0x(?:0|[1-9a-f][0-9a-f]*)$/.test(primary.timestamp))throw Error('invalid timestamp');
  const t=Number(BigInt(primary.timestamp));if(!Number.isSafeInteger(now)||!Number.isSafeInteger(t)||t>now||now-t>120)throw Error('stale');
  return {status:'MATCHED_RECENT_BLOCK',ageSeconds:now-t,execution:'NOT_AUTHORIZED'};
  }catch{return {status:'HOLD_BLOCK_UNVERIFIED',execution:'NOT_AUTHORIZED'}}

@@ -74,3 +74,8 @@ Current live workflow includes a same-route gas-to-USDT proxy. This is not indep
 ## Current verification checkpoint
 
 The current market workflow also checks the quoted block hash and timestamp across two public RPC endpoints after the AI run. A mismatch, stale block or unavailable endpoint remains HOLD. No trade is authorized.
+
+
+## 20:00 KST regression checkpoint
+
+Reject malformed/noncanonical RPC block timestamps before using freshness evidence. No execution. Reproduce with node --test *.test.mjs. Evidence: evidence/tests-2000.tap. No wallet use, order, signing, submission or settlement.

@@ -46,3 +46,8 @@ POST /current-evidence uses fixed Node child command route-size-guard.mjs, singl
 Browser now invokes actual market-agent, showing AI agreement/rejection and mandatory HOLD reasons. No execution or wallet.
 
 - Public native gas price plus 2x Quoter scenario; still no executable trade.
+
+
+## 20:00 KST regression checkpoint
+
+Reject malformed/noncanonical RPC block timestamps before using freshness evidence. No execution. Reproduce with node --test *.test.mjs. Evidence: evidence/tests-2000.tap. No wallet use, order, signing, submission or settlement.
