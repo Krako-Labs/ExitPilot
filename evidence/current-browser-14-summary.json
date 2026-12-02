@@ -1,0 +1,41 @@
+{
+  "browser": "Chrome CDP",
+  "desktopAndMobileLayout": true,
+  "status": "Completed read/local workflow · 17a90350-cc0c-43c0-83b8-5d976c84575a",
+  "summary": "USDC: HOLD_SIZE_IMPACT (8321 bps) | USDT: WITHIN_BOUND (1 bps) | HOLD_UNTIL_ORACLE_GAS_AND_WALLET_GATES",
+  "proof": {
+    "runId": "17a90350-cc0c-43c0-83b8-5d976c84575a",
+    "at": "2026-12-02T04:58:55.114Z",
+    "mode": "CURRENT_READ_OR_LOCAL_WORKFLOW_NO_REAL_PAYMENT_OR_TRADE",
+    "result": {
+      "mode": "PUBLIC_READ_ONLY",
+      "block": "0x1d7ce03",
+      "hash": "0x18f8d13783bc30a6e98cbab5ad00e8622bea7fc1dd657245a5de1f61832b1604",
+      "at": "2026-12-02T04:58:46.278Z",
+      "pairs": [
+        {
+          "symbol": "USDC",
+          "pool": "0xb580d654ce892181937aac80ea165950cb7d0e02",
+          "fee": 3000,
+          "oneRaw": "42274",
+          "tenRaw": "70990",
+          "impactBps": 8321,
+          "sizeCheck": "HOLD_SIZE_IMPACT",
+          "execution": "NOT_AUTHORIZED"
+        },
+        {
+          "symbol": "USDT",
+          "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+          "fee": 3000,
+          "oneRaw": "80213",
+          "tenRaw": "802128",
+          "impactBps": 1,
+          "sizeCheck": "WITHIN_BOUND",
+          "execution": "NOT_AUTHORIZED"
+        }
+      ],
+      "decision": "HOLD_UNTIL_ORACLE_GAS_AND_WALLET_GATES",
+      "limit": "Same-asset independent quotes, not trade execution. USDT parity and gas not verified."
+    }
+  }
+}
