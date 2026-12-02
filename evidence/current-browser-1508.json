@@ -1,0 +1,82 @@
+{
+  "browser": "Chrome CDP",
+  "desktopAndMobileLayout": true,
+  "status": "Completed read/local workflow · 8d42de7b-753d-423d-9667-da3f5417a934",
+  "summary": "USDC: HOLD_SIZE_IMPACT (8321 bps) | USDT: WITHIN_BOUND (1 bps) | HOLD | AGREES_WITH_HOLD | HSK_ORACLE_STALE_OR_UNKNOWN | USDT_INDEPENDENT_VALUATION_UNVERIFIED | GAS_AND_POSITION_UNVERIFIED | No trade executed.",
+  "proof": {
+    "runId": "8d42de7b-753d-423d-9667-da3f5417a934",
+    "at": "2026-12-02T06:10:24.015Z",
+    "mode": "CURRENT_READ_OR_LOCAL_WORKFLOW_NO_REAL_PAYMENT_OR_TRADE",
+    "result": {
+      "mode": "PUBLIC READ ONLY + AI RISK REVIEW",
+      "block": "0x1d7d661",
+      "hash": "0x656267421da49d84384d9f5cd31dcebe855bfdba0d41130501ca75006fae2ceb",
+      "at": "2026-12-02T06:10:24.005Z",
+      "oracle": {
+        "h": {
+          "answer": "8053400",
+          "updated": 1796182285,
+          "round": "18446744073709573234",
+          "raw": "0x000000000000000000000000000000000000000000000001000000000000547200000000000000000000000000000000000000000000000000000000007ae298000000000000000000000000000000000000000000000000000000006b0f910d000000000000000000000000000000000000000000000000000000006b0f910d0000000000000000000000000000000000000000000000010000000000005472",
+          "decimals": 8,
+          "feed": "0x86CE42c1b714149Dc3A7b17169EF67b5F78A224b"
+        },
+        "u": {
+          "answer": "99973163",
+          "updated": 1796112003,
+          "round": "18446744073709552334",
+          "raw": "0x00000000000000000000000000000000000000000000000100000000000002ce0000000000000000000000000000000000000000000000000000000005f5782b000000000000000000000000000000000000000000000000000000006b0e7e83000000000000000000000000000000000000000000000000000000006b0e7e8300000000000000000000000000000000000000000000000100000000000002ce",
+          "decimals": 8,
+          "feed": "0x244Ce344df8837c9d938867E2Ffbf0E4B0169B56"
+        }
+      },
+      "pairs": [
+        {
+          "symbol": "USDC",
+          "pool": "0xb580d654ce892181937aac80ea165950cb7d0e02",
+          "fee": 3000,
+          "oneRaw": "42274",
+          "tenRaw": "70990",
+          "impactBps": 8321,
+          "sizeCheck": "HOLD_SIZE_IMPACT",
+          "execution": "NOT_AUTHORIZED"
+        },
+        {
+          "symbol": "USDT",
+          "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+          "fee": 3000,
+          "oneRaw": "80213",
+          "tenRaw": "802128",
+          "impactBps": 1,
+          "sizeCheck": "WITHIN_BOUND",
+          "execution": "NOT_AUTHORIZED"
+        }
+      ],
+      "model": "gemma3:4b",
+      "raw": "HOLD",
+      "decision": {
+        "action": "HOLD",
+        "reasons": [
+          "HSK_ORACLE_STALE_OR_UNKNOWN",
+          "USDT_INDEPENDENT_VALUATION_UNVERIFIED",
+          "GAS_AND_POSITION_UNVERIFIED"
+        ],
+        "candidates": [
+          {
+            "symbol": "USDT",
+            "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+            "fee": 3000,
+            "oneRaw": "80213",
+            "tenRaw": "802128",
+            "impactBps": 1,
+            "sizeCheck": "WITHIN_BOUND",
+            "execution": "NOT_AUTHORIZED"
+          }
+        ],
+        "execution": "NOT_AUTHORIZED",
+        "ai": "AGREES_WITH_HOLD"
+      },
+      "limit": "No verified USDT oracle, gas or position; no executable proposal or trade."
+    }
+  }
+}
