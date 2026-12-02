@@ -1,0 +1,20 @@
+{
+  "project": "ExitPilot",
+  "node": "v26.7.0",
+  "files": {
+    "preview.mjs": "46fb98669df35d381268b7016cebf68c3e975efe6a379f5ffcc112abf28d140a",
+    "preview.html": "2020476ca80476cab18897ee091d3a6e74a42d460662a4f8f495c209f434bba0",
+    "preview.test.mjs": "f8c79b00306c94bbba0da5bf1b3285e80c9f6feb8dfe91c32c120682bff954e0",
+    "proof-cases.mjs": "f1184bdb27fa92b1d8429c943862ec83596f96defb62cbc77dbfbd1043f463d9",
+    "demo-cases.mjs": "d2bab23b07c4b88370c2d7ec453bda51a82733261560ac475a6234613cc024e6",
+    "workflow.mjs": "7f4ac6b0f2cfaa9167df57574e0feb8bb708b882558b259bb67b733ea681b65b",
+    "core.mjs": "25d52d4e66c9076e7e6ccfedd13780fbc5562900e4700d2c6c2c440f37bda2e1",
+    "snapshot.mjs": "dc6a158bf14d32321c7ef96a01f4a50d765b19c17374a0acf02aaf93ececedd9",
+    "live.mjs": "0ab90ebbfcf5d9cffec9f10cfcf6ee49836d3b0ab91da69612b20b2546860cc0",
+    "hsk-read.mjs": "9a79e9733fc88fd8c9be6d6ce8b99e04c0c99f7010a4ad293e20303b9e429e3e"
+  },
+  "previewTest": "{\"actions\":[\"SELL_PROPOSAL\",\"HOLD\",\"HOLD\",\"HOLD\",\"HOLD\",\"EXIT_PROPOSAL\",\"HOLD\",\"HOLD\"],\"operatorRoutesBlocked\":7,\"rerun\":true}\n✔ isolated preview executes core scenarios and rejects operator routes (33.528375ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 53.350208\n",
+  "permissionCheck": "permission negative checks passed\n",
+  "network": "Network allowed for loopback test; not a network sandbox",
+  "mode": "FIXTURE_ONLY_NO_WALLET_NO_HSP"
+}

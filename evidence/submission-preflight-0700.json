@@ -1,0 +1,17 @@
+{
+  "project": "ExitPilot",
+  "baseCommit": "f5bc1fb2513cb36db569a201f994cf269441239a",
+  "tests": {
+    "tests": 44,
+    "pass": 44,
+    "fail": 0
+  },
+  "fixturePortable": "PASS",
+  "bundleVerification": "PASS",
+  "priorVideoHash": "PASS",
+  "priorVideoDecode": "PASS",
+  "humanReview": "pending",
+  "publicRelease": "not authorized",
+  "settlement": "not performed",
+  "submission": "not performed"
+}
