@@ -27,3 +27,7 @@ The internal evidence/demo-08.mp4 is a silent edited slideshow of actual browser
 ## 09:00 checkpoint
 
 Run `node snapshot-report.mjs` for the bounded evidence workflow. No wallet or HSP calls. See evidence/run-09.json and stderr; observations may fail closed.
+
+### Read-only size diagnostic (Dec 2)
+
+Run `node route-diagnostic.mjs`. Compares quotes at fixed sizes and checks public aggregate timestamp; no wallet or execution, no oracle substitution.

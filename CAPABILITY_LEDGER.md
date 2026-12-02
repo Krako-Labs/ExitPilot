@@ -24,3 +24,5 @@
 ## 09:00 checkpoint
 
 Added snapshot-report.mjs, regression test, actual execution evidence. No actual trade/payment or AI inference.
+
+- 10:00: public aggregate timestamp / read-only size diagnostic; does not authorize any proposal or trade.
