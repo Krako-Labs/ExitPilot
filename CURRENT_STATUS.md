@@ -1,10 +1,10 @@
 # ExitPilot — current evidence, 2026-12-03 01:00 KST
 
 > **Submission update — December 3, 2026, 12:15 KST:** Initial DoraHacks submission completed: [Build 53038](https://dorahacks.io/build/53038) · [Current demo video](https://youtu.be/C8mOe5U2yQw).
-> Selection, judging and award outcomes remain unconfirmed. Statements below about unsubmitted status or excluded video work describe earlier checkpoints.
+> Selection, judging and award outcomes remain unconfirmed. Statements below about unsubmitted status, private visibility or excluded video work describe earlier checkpoints.
 > Controlled-input exit decisions and read-only quotes; no actual position was sold, no swap was submitted, and no mainnet deployment was completed.
 > Implementation evidence remains at [a773dbd](https://github.com/Krako-Labs/ExitPilot/commit/a773dbde75b759a99123f361111246a9e68fea2a). This documentation update did not rerun tests.
-> The repository remains private. Judge access to the private code is not yet verified.
+> **Public access update — December 3, 2026, 12:33 KST:** The repository is PUBLIC. Unauthenticated requests for repository metadata, README.md and core.mjs returned HTTP 200.
 
 Compare a fixed-stop baseline with a bounded exit decision. Healthy fixture → sell proposal; stale data or low liquidity → HOLD.
 
