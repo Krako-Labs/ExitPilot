@@ -1,5 +1,7 @@
 # ExitPilot — Submission draft
 
+> **Historical pre-submission draft.** The initial Build is submitted. The repository is public, and the demo video is available at the submitted link. The pending gates below describe the earlier draft, not current submission status. See [the current rules and implementation review](RULE_COMPLIANCE.md) for verified status and remaining work.
+
 HSK Chain Horizon Hackathon Seoul 2026 · Track: Trading · Team Krako
 
 Exit risky positions only when fresh market evidence and deterministic risk limits support the proposed exit.

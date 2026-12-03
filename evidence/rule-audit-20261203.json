@@ -1,0 +1,35 @@
+{
+  "reviewedAt": "2026-12-03T04:10:04.752811+00:00",
+  "project": "ExitPilot",
+  "baseline": "32ff4d006a5aa6c35879caa7e2bd52e8bf5d023f",
+  "testCommand": "node --test --test-reporter=tap *.test.mjs",
+  "testsPassed": 46,
+  "testScope": "fixture and loopback; no live financial, RPC or model calls",
+  "actualTransactionsThisReview": 0,
+  "signaturesThisReview": 0,
+  "deploymentsThisReview": 0,
+  "executionAuthorization": "NOT_AUTHORIZED",
+  "changes": "explicit route and snapshot identity validation plus current rules review",
+  "officialPagesObservedAt": "2026-12-03T13:07:00+09:00",
+  "officialSources": [
+    "https://dorahacks.io/hackathon/hskchainseoul/detail",
+    "https://dorahacks.io/hackathon/hskchainseoul/tracks",
+    "https://dorahacks.io/hackathon/hskchainseoul/q&a",
+    "https://luma.com/mwn8lt3q"
+  ],
+  "sha256": {
+    "workflow.mjs": "868996d850fb479d266f7f915bbd9aadcb3ffc91d29a71e8fc68a93f54aeb3bc",
+    "snapshot.mjs": "c7b76794b94767ec1b0fb7e237430285d1c9a68e0641fa2b02ed1c0499c5a956",
+    "RULE_COMPLIANCE.md": "ae8a7f91ad97b28bfc06f334f24a53074737b9a0b45a73c32d2a89230c2b62bb",
+    "SUBMISSION_DRAFT.md": "97266b1e25664fbedc45a27906aca4a8cbafcae7c77b20b1ad5ae40613cb2d9f",
+    "evidence/rule-audit-20261203-tests.tap": "2c2e24e0680b393027b571e3f6ab62f9e751706bf9011e85df911949f0ff6534"
+  },
+  "limits": [
+    "No autonomous trading or wallet-specific transaction execution implemented",
+    "No mainnet project deployment",
+    "Post-cutoff commit treatment unconfirmed",
+    "Organizer selection and eligibility decision unconfirmed",
+    "License not selected; shared contest-authored code disclosed"
+  ],
+  "officialObservationScope": "Root re-read Details, Tracks and Q&A in the public browser; reviewer independently retrieved Luma and compared the saved rule observations."
+}
