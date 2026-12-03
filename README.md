@@ -69,13 +69,14 @@ The stack is Node.js ES modules, a plain HTML/CSS/JavaScript UI, JSON-RPC reads 
 
 ## Inspect the evidence
 
-The December 3 implementation checkpoint, [a773dbd](https://github.com/Krako-Labs/ExitPilot/commit/a773dbde75b759a99123f361111246a9e68fea2a), records **44 passing regression tests** and **16 browser scenario checks** across desktop and mobile widths. These are recorded results.
+The current rules review passed **46/46 regression tests**, including missing route and block identity checks. The earlier implementation checkpoint, [a773dbd](https://github.com/Krako-Labs/ExitPilot/commit/a773dbde75b759a99123f361111246a9e68fea2a), records **16 browser scenario checks** across desktop and mobile widths; those browser checks were not rerun for this guard update.
 
 - [Decision workflow](workflow.mjs), [snapshot guard](snapshot.mjs) and [controlled scenarios](demo-cases.mjs) — the rules behind the comparison.
 - [Preview server](preview.mjs) and [app UI](preview.html) — the isolated local demo.
 - [Market and AI review](market-agent.mjs) — read-only evidence, mandatory `HOLD` reasons and model reconciliation.
-- [Regression results](evidence/tests-0800.tap) and [browser results](evidence/browser-0800.json) — the recorded 44/44 and 16/16 checks.
+- [Current regression results](evidence/rule-audit-20261203-tests.tap) and [earlier browser results](evidence/browser-0800.json) — 46/46 local tests and the recorded 16/16 browser checks.
 - [Earlier testnet quote evidence](evidence/sponsor-0800.json) — the historical 08:00 checkpoint, separate from the fresh request in the current video.
+- [Rules and implementation review](RULE_COMPLIANCE.md) — official requirements, current evidence and remaining work.
 - [Current status](CURRENT_STATUS.md) — dated implementation and submission checkpoints.
 - [Development history](docs/README_HISTORY.md) — the earlier README chronology, preserved as historical context.
 
